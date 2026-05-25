@@ -11,7 +11,12 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
-@Config(application = Application::class, manifest = Config.NONE, sdk = [28])
+@Config(
+    application = Application::class,
+    manifest = Config.NONE,
+    sdk = [28],
+    instrumentedPackages = ["org.conscrypt"],
+)
 class ReadingProgressTextFormatterRobolectricTest {
 
     private lateinit var formatter: ReadingProgressTextFormatter
