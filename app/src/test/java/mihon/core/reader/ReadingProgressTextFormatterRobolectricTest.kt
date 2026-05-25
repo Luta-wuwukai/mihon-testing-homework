@@ -15,7 +15,6 @@ import org.robolectric.annotation.Config
     application = Application::class,
     manifest = Config.NONE,
     sdk = [28],
-    instrumentedPackages = ["org.conscrypt"],
 )
 class ReadingProgressTextFormatterRobolectricTest {
 
