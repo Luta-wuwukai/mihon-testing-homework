@@ -1,0 +1,4 @@
+<resources>
+    <string name="reader_progress_empty">No pages available</string>
+    <string name="reader_progress_summary">Page %1$d of %2$d (%3$d%%)</string>
+</resources>

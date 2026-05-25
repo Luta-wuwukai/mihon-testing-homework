@@ -20,7 +20,9 @@ androidx-profileInstaller = "1.4.1"
 androidx-recyclerView = "1.4.0"
 androidx-sqlite = "2.6.2"
 androidx-test-espresso = "3.7.0"
+androidx-test-core = "1.7.0"
 androidx-test-junit = "1.3.0"
+androidx-test-runner = "1.7.0"
 androidx-test-uiautomator = "2.3.0"
 androidx-viewPager = "1.1.0"
 androidx-work = "2.11.2"
@@ -41,6 +43,7 @@ image-decoder = "e03b81e18a"
 injekt = "91edab2317"
 jsoup = "1.22.2"
 junit = "6.0.3"
+junit4 = "4.13.2"
 kotest-assertions = "6.1.11"
 kotlin-gradle = "2.3.21"
 kotlinx-collections-immutable = "0.4.0"
@@ -59,6 +62,7 @@ okio = "3.17.0"
 photoView = "2.3.0"
 quickJs = "547f5b1597"
 reorderable = "3.1.0"
+robolectric = "4.16"
 rxJava = "1.3.8"
 shizuku = "13.1.5"
 spotless = "8.4.0"
@@ -107,7 +111,9 @@ androidx-profileInstaller = { module = "androidx.profileinstaller:profileinstall
 androidx-recyclerView = { module = "androidx.recyclerview:recyclerview", version.ref = "androidx-recyclerView" }
 androidx-sqlite-bundled = { module = "androidx.sqlite:sqlite-bundled", version.ref = "androidx-sqlite" }
 androidx-test-espresso-core = { module = "androidx.test.espresso:espresso-core", version.ref = "androidx-test-espresso" }
+androidx-test-core = { module = "androidx.test:core", version.ref = "androidx-test-core" }
 androidx-test-junit = { module = "androidx.test.ext:junit-ktx", version.ref = "androidx-test-junit" }
+androidx-test-runner = { module = "androidx.test:runner", version.ref = "androidx-test-runner" }
 androidx-test-uiautomator = { module = "androidx.test.uiautomator:uiautomator", version.ref = "androidx-test-uiautomator" }
 androidx-viewPager = { module = "androidx.viewpager:viewpager", version.ref = "androidx-viewPager" }
 androidx-work = { module = "androidx.work:work-runtime", version.ref = "androidx-work" }
@@ -131,6 +137,8 @@ image-decoder = { module = "com.github.mihonapp:image-decoder", version.ref = "i
 injekt = { module = "com.github.mihonapp:injekt", version.ref = "injekt" }
 jsoup = { module = "org.jsoup:jsoup", version.ref = "jsoup" }
 junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit" }
+junit-vintage = { module = "org.junit.vintage:junit-vintage-engine", version.ref = "junit" }
+junit4 = { module = "junit:junit", version.ref = "junit4" }
 junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
 kotest-assertions = { module = "io.kotest:kotest-assertions-core", version.ref = "kotest-assertions" }
 kotlin-compose-compiler-gradle = { module = "org.jetbrains.kotlin:compose-compiler-gradle-plugin", version.ref = "kotlin-gradle" }
@@ -163,6 +171,7 @@ okio = { module = "com.squareup.okio:okio", version.ref = "okio" }
 photoView = { module = "com.github.chrisbanes:PhotoView", version.ref = "photoView" }
 quickJs = { module = "com.github.zhanghai.quickjs-java:quickjs-android", version.ref = "quickJs" }
 reorderable = { module = "sh.calvin.reorderable:reorderable", version.ref = "reorderable" }
+robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
 rxJava = { module = "io.reactivex:rxjava", version.ref = "rxJava" }
 shizuku-api = { module = "dev.rikka.shizuku:api", version.ref = "shizuku" }
 shizuku-provider = { module = "dev.rikka.shizuku:provider", version.ref = "shizuku" }
