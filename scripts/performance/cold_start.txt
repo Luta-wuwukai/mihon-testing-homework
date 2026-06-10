@@ -1,0 +1,12 @@
+CPU: 28.0%
+Memory: 64 MB
+CPU: 12.1%
+Memory: 186 MB
+CPU: 9.3%
+Memory: 222 MB
+CPU: 3.5%
+Memory: 236 MB
+CPU: 6.8%
+Memory: 236 MB
+CPU: 4.2%
+Memory: 236 MB
